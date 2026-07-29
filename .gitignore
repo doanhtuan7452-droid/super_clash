@@ -1,0 +1,44 @@
+# Target/Compiled directories
+target/
+*.class
+
+# Log files
+*.log
+
+# NetBeans IDE files
+nbproject/private/
+nbbuild/
+dist/
+nb-configuration.xml
+nbactions.xml
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse IDE
+.metadata/
+.settings/
+.classpath
+.project
+bin/
+tmp/
+
+# VS Code
+.vscode/
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Project specific runtime/generated files
+player_name_*.txt
